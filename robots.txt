@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nothinggpt.github.io/topic-roulette/sitemap.xml
